@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pliego y Lomo — Taller de encuadernación y restauración editorial</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="stylesheet" href="css/animaciones.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-current="page">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span>Pliego y Lomo</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="servicios.html">Servicios y obras</a></li>
+          <li><a class="nav-link" href="movimiento.html">Guía de movimiento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Cabecera editorial de alto impacto visual con imagen principal y ficha destacada -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Encuadernación artística · Restauración · Tiradas de autor</p>
+          <h1 id="hero-titulo">Libros con alma, lomos que respiran y oficio de taller</h1>
+          <p class="hero-lead">
+            Recuperamos ejemplares históricos, cosimos cuadernillos a mano y diseñamos ediciones
+            especiales con pieles, telas y papeles que atraen la mirada al instante.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary anim-btn" href="servicios.html">Explorar catálogo y procesos</a>
+            <a class="btn btn-secondary" href="movimiento.html">Ver guía de movimiento</a>
+          </div>
+          <dl class="hero-metrics">
+            <div>
+              <dt>Costura vista</dt>
+              <dd>Lino y cáñamo</dd>
+            </div>
+            <div>
+              <dt>Conservación</dt>
+              <dd>Materiales reversibles</dd>
+            </div>
+            <div>
+              <dt>Edición</dt>
+              <dd>Pieza única o serie corta</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="img/hero-taller.jpg"
+            alt="Encuadernación artesanal con lomo en piel, hilos de coser y pliegos sobre mesa de madera"
+            width="960"
+            height="680"
+          />
+          <figcaption>Lomo trabajado en relieve y costura manual en el taller.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Procesos principales con fotografía en cada tarjeta e interruptor interactivo -->
+    <section class="section section--warm" aria-labelledby="procesos-titulo">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Especialidades del taller</p>
+          <h2 id="procesos-titulo">Procesos que combinan técnica y presencia</h2>
+          <p>
+            Cada encargo se estudia por su soporte y uso real. Guarda los procesos que te interesen
+            para revisar tu selección.
+          </p>
+        </div>
+<div class="cards-grid">
+          <article class="card anim-reveal">
+            <div class="card__inner">
+              <div class="card__front">
+                <figure class="card__media">
+                  <img
+                    src="img/proceso-papel.jpg"
+                    alt="Hojas de papel antiguo con textura y bordes irregulares bajo luz lateral"
+                    width="640"
+                    height="420"
+                  />
+                </figure>
+                <div class="card__body">
+                  <div>
+                    <h3>Consolidación de papel</h3>
+                    <p>Limpieza en seco, refuerzo de rasgaduras y estabilización sin perder el grano original.</p>
+                  </div>
+                  <span class="card__flip-hint">Pasa el ratón o enfoca para ver detalles</span>
+                </div>
+              </div>
+              <div class="card__back">
+                <h3>Ficha de consolidación</h3>
+                <p>Indicada para pliegos quebradizos, manchas o desgarros en márgenes y lomos.</p>
+                <ul>
+                  <li><strong>Soporte:</strong> papel japonés y adhesivos reversibles.</li>
+                  <li><strong>Resultado:</strong> mayor resistencia sin alterar el tacto.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card__footer">
+              <label class="save-toggle">
+                <input type="checkbox" class="save-toggle__input" />
+                <span class="save-toggle__pill" aria-hidden="true"></span>
+                <span class="save-toggle__text">Guardar proceso</span>
+              </label>
+            </div>
+          </article>
+
+          <article class="card anim-reveal">
+            <div class="card__inner">
+              <div class="card__front">
+                <figure class="card__media">
+                  <img
+                    src="img/proceso-costura.jpg"
+                    alt="Cuadernillos de papel cosidos a mano con aguja e hilo encerado"
+                    width="640"
+                    height="420"
+                  />
+                </figure>
+                <div class="card__body">
+                  <div>
+                    <h3>Cosido sobre nervios</h3>
+                    <p>Estructura firme sobre cintas o cordeles para que el libro abra plano sin forzar el lomo.</p>
+                  </div>
+                  <span class="card__flip-hint">Pasa el ratón o enfoca para ver detalles</span>
+                </div>
+              </div>
+              <div class="card__back">
+                <h3>Ficha de costura</h3>
+                <p>Refuerza la unión de cuadernillos en obras de consulta o reediciones cuidadas.</p>
+                <ul>
+                  <li><strong>Material:</strong> hilo de lino o cáñamo encerado.</li>
+                  <li><strong>Ventaja:</strong> apertura cómoda y lomo duradero.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card__footer">
+              <label class="save-toggle">
+                <input type="checkbox" class="save-toggle__input" />
+                <span class="save-toggle__pill" aria-hidden="true"></span>
+                <span class="save-toggle__text">Guardar proceso</span>
+              </label>
+            </div>
+          </article>
+
+          <article class="card anim-reveal">
+            <div class="card__inner">
+              <div class="card__front">
+                <figure class="card__media">
+                  <img
+                    src="img/proceso-estuche.jpg"
+                    alt="Estuche de conservación en tela y cartón con acabado artesanal"
+                    width="640"
+                    height="420"
+                  />
+                </figure>
+                <div class="card__body">
+                  <div>
+                    <h3>Estuches y cajas a medida</h3>
+                    <p>Protección de alto contraste con cartón libre de ácido, telas teñidas y cierre ajustado.</p>
+                  </div>
+                  <span class="card__flip-hint">Pasa el ratón o enfoca para ver detalles</span>
+                </div>
+              </div>
+              <div class="card__back">
+                <h3>Ficha de conservación</h3>
+                <p>Protege ejemplares frente a polvo, luz, golpes y cambios ambientales.</p>
+                <ul>
+                  <li><strong>Estructura:</strong> cartón de conservación a medida.</li>
+                  <li><strong>Acabado:</strong> tela de encuadernación e interior suave.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card__footer">
+              <label class="save-toggle">
+                <input type="checkbox" class="save-toggle__input" />
+                <span class="save-toggle__pill" aria-hidden="true"></span>
+                <span class="save-toggle__text">Guardar proceso</span>
+              </label>
+            </div>
+          </article>
+        </div>
+        
+          </article>
+
+         
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería visual de acabados para captar la atención del cliente -->
+    <section class="section" aria-labelledby="muestra-titulo">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Muestra de acabados</p>
+          <h2 id="muestra-titulo">Texturas, cortes y cubiertas con carácter</h2>
+          <p>Una selección de detalles de taller pensados para captar la mirada y explicar el oficio.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <figure class="showcase-item anim-reveal">
+            <img
+              src="img/acabado-dorado2.jpg"
+              alt="Detalle de estampación y canto de libro con acabado cálido"
+              width="700"
+              height="480"
+            />
+            <figcaption><strong>Cantos y estampación:</strong> acentos cálidos que rematan el volumen.</figcaption>
+          </figure>
+          <figure class="showcase-item anim-reveal">
+            <img
+              src="img/acabado-piel.jpg"
+              alt="Cubierta de libro en piel y tela con costuras marcadas"
+              width="700"
+              height="480"
+            />
+            <figcaption><strong>Lomos articulados:</strong> unión limpia entre tapa, bisagra y pliegos.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Pliego y Lomo</strong> — Proyecto de Diseño de Interfaces Web (2.º DAW) Sulay Valle.</p>
+      <nav aria-label="Enlaces del pie">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios y obras</a>
+        <a href="movimiento.html">Guía de movimiento</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

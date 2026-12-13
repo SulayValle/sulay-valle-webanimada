@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios y fichas — Pliego y Lomo</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="stylesheet" href="css/animaciones.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span>Pliego y Lomo</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link is-active" href="servicios.html" aria-current="page">Servicios y obras</a></li>
+          <li><a class="nav-link" href="movimiento.html">Guía de movimiento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Catálogo de intervenciones</p>
+        <h1>Servicios y fichas desplegables</h1>
+        <p>
+          Pasa el cursor o enfoca cada ficha para que se levante como una cubierta desde su borde
+          izquierdo y muestre la pauta técnica recomendada.
+        </p>
+      </div>
+
+      <!-- Fichas con apertura 3D desde el lomo izquierdo (rotateY suave hasta -28deg o relevo de ficha) -->
+      <div class="flap-grid">
+        <article class="flap-card" tabindex="0">
+          <div class="flap-card__cover">
+            <img
+              src="img/servicio-holandesa.jpg"
+              alt="Libro con encuadernación holandesa en lomo y puntas de piel"
+              width="640"
+              height="400"
+            />
+            <div class="flap-card__body">
+              <h2>Encuadernación holandesa</h2>
+              <p>Lomo y puntas en piel o tela con planos en papel decorado de alto contraste.</p>
+              <span class="hint">Acércate para ver pauta técnica</span>
+            </div>
+          </div>
+          <aside class="flap-card__detail" aria-label="Pauta técnica">
+            <h3>Pauta técnica</h3>
+            <p>Ideal para obras de consulta frecuentes: equilibra resistencia en el lomo y ligereza en mano.</p>
+          </aside>
+        </article>
+
+        <article class="flap-card" tabindex="0">
+          <div class="flap-card__cover">
+            <img
+              src="img/servicio-cubiertas.jpg"
+              alt="Restauración de cubiertas antiguas sobre mesa de encuadernación"
+              width="640"
+              height="400"
+            />
+            <div class="flap-card__body">
+              <h2>Restauración de cubiertas</h2>
+              <p>Reintegración de esquinas golpeadas y refuerzo de bisagras sin forzar el ejemplar.</p>
+              <span class="hint">Acércate para ver pauta técnica</span>
+            </div>
+          </div>
+          <aside class="flap-card__detail" aria-label="Pauta técnica">
+            <h3>Pauta técnica</h3>
+            <p>Emplea adhesivos reversibles y refuerzos discretos para conservar la lectura histórica.</p>
+          </aside>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Pliego y Lomo</strong> — Proyecto de Diseño de Interfaces Web (2.º DAW) Sulay Valle.</p>
+      <nav aria-label="Enlaces del pie">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios y obras</a>
+        <a href="movimiento.html">Guía de movimiento</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

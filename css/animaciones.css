@@ -1,0 +1,688 @@
+/* ==========================================================================
+   ESTILO PERGAMINO QUEMADO Y MAQUETACIÓN MOBILE FIRST — PLIEGO Y LOMO
+   Efecto de pergamino envejecido con bordes tostados/quemados en CSS puro.
+   ========================================================================== */
+
+:root {
+  --bg-parchment: #e7d5b3;
+  --bg-sheet: #f7eedc;
+  --bg-sheet-deep: #dec79e;
+  --ink-primary: #231811;
+  --ink-secondary: #544233;
+  --accent-lacre: #8f2419;
+  --accent-brass: #9a6b1f;
+  --ink-on-accent: #fbf6eb;
+  --rule-color: #a98b5f;
+  --focus-ring: #1d4ed8;
+
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --container-max: 1120px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: clip;
+}
+
+/* Fondo con sensación de pergamino quemado: bordes tostados/oscuros hacia los extremos,
+   manchas cálidas de fuego/humo suave y grano de papel antiguo */
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink-primary);
+  background-color: var(--bg-parchment);
+  background-image:
+    radial-gradient(ellipse at center, transparent 48%, rgba(88, 44, 18, 0.24) 82%, rgba(36, 17, 7, 0.46) 100%),
+    radial-gradient(circle at 8% 12%, rgba(45, 21, 9, 0.34), transparent 28%),
+    radial-gradient(circle at 93% 18%, rgba(56, 26, 10, 0.32), transparent 30%),
+    radial-gradient(circle at 15% 90%, rgba(42, 20, 8, 0.36), transparent 32%),
+    radial-gradient(circle at 88% 88%, rgba(38, 18, 8, 0.38), transparent 34%),
+    radial-gradient(circle at 50% 45%, rgba(168, 104, 34, 0.12), transparent 55%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(58, 34, 15, 0.03) 0px,
+      rgba(58, 34, 15, 0.03) 1px,
+      transparent 1px,
+      transparent 15px
+    );
+  box-shadow: inset 0 0 85px rgba(28, 13, 5, 0.35);
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: -100px;
+  z-index: 100;
+  padding: 0.65rem 1rem;
+  color: var(--ink-on-accent);
+  background: var(--ink-primary);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+.container {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+}
+
+/* Cabecera */
+.site-header {
+  background-color: rgba(247, 238, 220, 0.94);
+  border-bottom: 3px double var(--rule-color);
+  box-shadow: 0 3px 12px rgba(28, 13, 5, 0.14);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-block: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  text-decoration: none;
+}
+
+.brand__mark {
+  width: 14px;
+  height: 22px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--accent-lacre), var(--accent-brass));
+  border: 1px solid var(--ink-primary);
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 0.35rem 0.55rem;
+  color: var(--ink-primary);
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-link.is-active,
+.nav-link:hover {
+  color: var(--accent-lacre);
+  border-bottom-color: var(--accent-lacre);
+}
+
+/* Hero con borde de pergamino tostado */
+.hero {
+  padding-block: 2rem 2.25rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: center;
+  background-color: var(--bg-sheet);
+  padding: 1.5rem;
+  border: 1px solid var(--rule-color);
+  border-radius: var(--radius-md);
+  box-shadow:
+    inset 0 0 28px rgba(110, 58, 22, 0.18),
+    0 14px 28px rgba(28, 13, 5, 0.22);
+}
+
+.hero-grid > * {
+  min-width: 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-lacre);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  line-height: 1.22;
+  margin-top: 0;
+  color: var(--ink-primary);
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4.2vw, 2.75rem);
+  margin-bottom: 0.85rem;
+}
+
+.hero-lead {
+  margin: 0 0 1.4rem;
+  color: var(--ink-secondary);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background-color: var(--accent-lacre);
+  color: var(--ink-on-accent);
+  border-color: var(--ink-primary);
+}
+
+.btn-secondary {
+  background-color: var(--bg-sheet-deep);
+  color: var(--ink-primary);
+  border-color: var(--rule-color);
+}
+
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--rule-color);
+}
+
+.hero-metrics dt {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-brass);
+  font-weight: 700;
+}
+
+.hero-metrics dd {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+.hero-media {
+  margin: 0;
+  background: var(--bg-parchment);
+  border: 1px solid var(--rule-color);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem;
+  box-shadow: inset 0 0 18px rgba(88, 44, 18, 0.2);
+}
+
+.hero-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.hero-media figcaption {
+  padding: 0.6rem 0.35rem 0.15rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+/* Secciones y tarjetas */
+.section {
+  padding-block: 2.25rem;
+}
+
+.section--warm {
+  background-color: rgba(214, 189, 146, 0.52);
+  border-block: 1px solid var(--rule-color);
+  box-shadow: inset 0 0 36px rgba(58, 28, 10, 0.16);
+}
+
+.section-head {
+  margin-bottom: 1.75rem;
+  max-width: 62ch;
+}
+
+.section-head p {
+  margin: 0.5rem 0 0;
+  color: var(--ink-secondary);
+}
+
+.cards-grid,
+.showcase-grid,
+.flap-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+.cards-grid > *,
+.showcase-grid > *,
+.flap-grid > * {
+  min-width: 0;
+}
+
+.card,
+.showcase-item {
+  background-color: var(--bg-sheet);
+  border: 1px solid var(--rule-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow:
+    inset 0 0 16px rgba(110, 58, 22, 0.12),
+    0 8px 18px rgba(28, 13, 5, 0.14);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card__media {
+  margin: 0;
+  border-bottom: 1px solid var(--rule-color);
+  overflow: hidden;
+}
+
+.card__media img,
+.showcase-item img,
+.flap-card__cover img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.card__body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+  flex: 1;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.35rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+.showcase-item {
+  margin: 0;
+  padding: 0.6rem;
+}
+
+.showcase-item figcaption {
+  padding: 0.7rem 0.35rem 0.2rem;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+}
+
+/* Pie de página */
+.site-footer {
+  margin-top: 2.5rem;
+  background-color: rgba(247, 238, 220, 0.95);
+  border-top: 3px double var(--rule-color);
+  padding-block: 1.5rem;
+  font-size: 0.925rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-inner nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-inner a {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+/* Tableta (768 px) */
+@media (min-width: 768px) {
+  .hero {
+    padding-block: 3rem 2.5rem;
+  }
+
+  .hero-grid {
+    padding: 2.25rem;
+  }
+
+  .cards-grid,
+  .showcase-grid,
+  .flap-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* Escritorio (1280 px) */
+@media (min-width: 1280px) {
+  .hero-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 2.5rem;
+    padding: 2.75rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+/* ==========================================================================
+   ANIMACIONES — PLIEGO Y LOMO
+   Solo anima posición, escala, sombra o transparencia manteniendo tus colores.
+   ========================================================================== */
+
+:root {
+  --dur-fast: 160ms;
+  --dur-base: 260ms;
+  --dur-slow: 480ms;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+}
+
+/* Botones: movimiento suave al pasar, enfocar o pulsar sin cambiar su color */
+.anim-btn,
+.btn {
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out);
+}
+
+.anim-btn:hover,
+.anim-btn:focus-visible,
+.btn:hover,
+.btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
+}
+
+.anim-btn:active,
+.btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Interruptor: desplaza el tirador y hace un pulso breve al activarse */
+.save-toggle__pill::after {
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.save-toggle__input:checked + .save-toggle__pill::after {
+  transform: translateX(20px);
+}
+
+@keyframes confirm-pop {
+  0% {
+    transform: translateX(20px) scale(1);
+  }
+  50% {
+    transform: translateX(20px) scale(1.15);
+  }
+  100% {
+    transform: translateX(20px) scale(1);
+  }
+}
+
+.save-toggle__input:checked + .save-toggle__pill::after {
+  animation: confirm-pop 260ms var(--ease-out);
+}
+
+/* Aparición suave sin ocultar el contenido */
+@keyframes fade-up-gentle {
+  from {
+    opacity: 0.35;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.anim-reveal,
+.card {
+  animation: fade-up-gentle var(--dur-slow) var(--ease-out) both;
+}
+
+/* Movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .anim-btn:hover,
+  .anim-btn:focus-visible,
+  .anim-btn:active,
+  .btn:hover,
+  .btn:focus-visible,
+  .btn:active {
+    transform: none;
+    box-shadow: none;
+  }
+}
+/* Giro 3D de las tarjetas de proceso para mostrar información por detrás */
+.card {
+  perspective: 1100px;
+}
+
+.card__inner {
+  position: relative;
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform var(--dur-slow) var(--ease-in-out);
+}
+
+.card__front,
+.card__back {
+  grid-area: 1 / 1;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card__front {
+  display: flex;
+  flex-direction: column;
+}
+
+.card__back {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.5rem 1.25rem;
+  transform: rotateY(180deg);
+}
+
+.card__back ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.card__flip-hint {
+  display: inline-block;
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.card__footer {
+  padding: 0.85rem 1.25rem 1.25rem;
+}
+
+.card:hover .card__inner,
+.card:focus-within .card__inner {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card__inner {
+    transform-style: flat;
+    transition: none;
+  }
+
+  .card__front,
+  .card__back {
+    backface-visibility: visible;
+    -webkit-backface-visibility: visible;
+    transform: none;
+  }
+
+  .card__back {
+    display: none;
+  }
+
+  .card:hover .card__inner,
+  .card:focus-within .card__inner {
+    transform: none;
+  }
+
+  .card:hover .card__front,
+  .card:focus-within .card__front {
+    display: none;
+  }
+
+  .card:hover .card__back,
+  .card:focus-within .card__back {
+    display: flex;
+  }
+}
+/* Apertura como un libro desde el borde izquierdo con la pauta técnica detrás */
+.flap-card {
+  position: relative;
+  display: grid;
+  perspective: 1200px;
+}
+
+.flap-card__cover,
+.flap-card__detail {
+  grid-area: 1 / 1;
+}
+
+.flap-card__cover {
+  position: relative;
+  z-index: 2;
+  transform-origin: left center;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transition:
+    transform var(--dur-slow, 480ms) var(--ease-in-out, cubic-bezier(0.45, 0, 0.55, 1)),
+    box-shadow var(--dur-slow, 480ms) var(--ease-in-out, cubic-bezier(0.45, 0, 0.55, 1));
+}
+
+.flap-card__detail {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1.5rem;
+}
+
+/* Al pasar el ratón o enfocar con teclado: abre la cubierta dejando ver la pauta detrás */
+.flap-card:hover .flap-card__cover,
+.flap-card:focus-visible .flap-card__cover,
+.flap-card:focus-within .flap-card__cover {
+  transform: rotateY(-105deg);
+  box-shadow: 14px 0 24px rgba(0, 0, 0, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flap-card {
+    perspective: none;
+  }
+
+  .flap-card__cover {
+    transform-origin: initial;
+    backface-visibility: visible;
+    -webkit-backface-visibility: visible;
+    transition: none;
+  }
+
+  .flap-card:hover .flap-card__cover,
+  .flap-card:focus-visible .flap-card__cover,
+  .flap-card:focus-within .flap-card__cover {
+    transform: none;
+    box-shadow: none;
+  }
+}
